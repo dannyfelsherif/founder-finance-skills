@@ -1,0 +1,9 @@
+Customer,Invoice,Invoice date,Due date,Amount,Paid,Status
+Harbour Foods Group,1055,2026-12-08,2027-01-07,8200.00,0,Sent
+Lantern Books,1048,2026-10-14,2026-11-13,3150.00,0,Sent
+Lantern Books,1052,2026-11-16,2026-12-16,2250.00,0,Sent
+Copper Kettle Coffee,1050,2026-11-10,2026-12-10,2050.00,0,Sent
+Moss and Marrow,1041,2026-09-12,2026-10-12,900.00,0,Sent
+Tideway Yoga,1053,2026-11-20,2026-12-20,750.00,0,Sent
+Tideway Yoga,1056,2026-12-18,2027-01-17,700.00,0,Sent
+Harbour Foods Group,1051,2026-11-08,2026-12-08,8200.00,8200.00,Paid

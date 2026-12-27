@@ -1,0 +1,8 @@
+{
+  "name": "founder-finance",
+  "version": "1.0.0",
+  "description": "Finance skills for founders and SMEs: runway, cash forecast, hiring, pricing, late invoices, wasted spend, customer risk and investor updates.",
+  "author": { "name": "Oak", "url": "https://meetoak.ai" },
+  "license": "MIT",
+  "keywords": ["finance", "founders", "startups", "cash-flow", "runway", "invoices", "pricing"]
+}

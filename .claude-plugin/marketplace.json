@@ -1,0 +1,12 @@
+{
+  "name": "oak",
+  "description": "Finance skills for founders and SMEs, made by Oak",
+  "owner": { "name": "Oak", "url": "https://meetoak.ai" },
+  "plugins": [
+    {
+      "name": "founder-finance",
+      "source": "./",
+      "description": "Eight finance skills: runway, cash forecast, hiring, pricing, late invoices, wasted spend, customer risk and investor updates."
+    }
+  ]
+}
